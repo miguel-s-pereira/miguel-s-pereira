@@ -1,18 +1,13 @@
-### Hi there 👋
+### Hi, I'm Miguel! 👋
 
-<!--
-**miguel-s-pereira/miguel-s-pereira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a graphic designer transitioning into web development, currently completing a Master's in Communication and Web Technologies at the University of Aveiro.
 
-Here are some ideas to get you started:
+I'm particularly interested in frontend development, user experience and building functional web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Technologies:** React, TypeScript, JavaScript, Tailwind CSS, Node.js and PostgreSQL.
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=miguel-s-pereira)](https://github.com/anuraghazra/github-readme-stats)
+**Featured project - Vento**
+
+A mobile-first cultural event discovery application built with React, TypeScript and Tailwind CSS, using real event data.
+
+[GitHub repository](https://github.com/miguel-s-pereira/vento) | [Live demo](https://vento-ochre-three.vercel.app/)
