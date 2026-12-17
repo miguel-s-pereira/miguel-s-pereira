@@ -4,7 +4,7 @@ I'm a web developer with a background in multimedia communication and graphic de
 
 **Technologies:** React, TypeScript, JavaScript, Tailwind CSS, Node.js and PostgreSQL.
 
-**Featured project — Vento**
+**Featured project: Vento**
 
 A mobile-first cultural event discovery application built with React, TypeScript and Tailwind CSS, using real event data.
 
