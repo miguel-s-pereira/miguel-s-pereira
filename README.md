@@ -1,12 +1,10 @@
 ### Hi, I'm Miguel! 👋
 
-I'm a graphic designer transitioning into web development, currently completing a Master's in Communication and Web Technologies at the University of Aveiro.
-
-I'm particularly interested in frontend development, user experience and building functional web applications.
+I'm a web developer with a background in multimedia communication and graphic design, currently finalising my Master's in Communication and Web Technologies at the University of Aveiro.
 
 **Technologies:** React, TypeScript, JavaScript, Tailwind CSS, Node.js and PostgreSQL.
 
-**Featured project - Vento**
+**Featured project — Vento**
 
 A mobile-first cultural event discovery application built with React, TypeScript and Tailwind CSS, using real event data.
 
